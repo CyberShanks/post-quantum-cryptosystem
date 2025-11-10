@@ -1,0 +1,9 @@
+[submodule "LWE_Cryptosystem"]
+	path = LWE_Cryptosystem
+	url = git@github.com:CyberShanks/LWE_Cryptosystem.git
+[submodule "NTRU_cryptosystem"]
+	path = NTRU_cryptosystem
+	url = git@github.com:CyberShanks/NTRU_cryptosystem.git
+[submodule "GGH-cryptosystem"]
+	path = GGH-cryptosystem
+	url = git@github.com:CyberShanks/GGH-cryptosystem.git
