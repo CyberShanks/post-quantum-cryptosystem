@@ -7,3 +7,6 @@
 [submodule "GGH-cryptosystem"]
 	path = GGH-cryptosystem
 	url = git@github.com:CyberShanks/GGH-cryptosystem.git
+[submodule "McEliece_cryptosystem"]
+	path = McEliece_cryptosystem
+	url = https://github.com/CyberShanks/McEliece_cryptosystem
