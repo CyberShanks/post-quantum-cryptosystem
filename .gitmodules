@@ -10,3 +10,6 @@
 [submodule "McEliece_cryptosystem"]
 	path = McEliece_cryptosystem
 	url = https://github.com/CyberShanks/McEliece_cryptosystem
+[submodule "BIKE_cryptosystem"]
+	path = BIKE_cryptosystem
+	url = https://github.com/CyberShanks/BIKE_cryptosystem
